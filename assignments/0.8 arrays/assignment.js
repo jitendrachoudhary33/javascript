@@ -13,7 +13,7 @@
 // Ques = What are the two ways mentioned in the notes to create an array in JavaScript?
 //         => Using square brackets (recommended) 
 //         => Using the Array constructor (less common)
-                // eg. => 
+// eg. => 
 //                     const arry = new Array(30,30,40,40,40)
 //                         console.log(arry)
 // //   
@@ -73,7 +73,7 @@
 // let colors = ["Red","Blue","pink"]
 // for (const color of colors) {
 //     console.log(color);
-    
+
 // }
 // console.log(colors.indexOf("Blue"))
 
@@ -189,9 +189,9 @@
 // // 
 
 // const marks = [
-    // [85, 90, 78],
-    // [70, 75, 80],
-    // '[88, 82, 95],
+// [85, 90, 78],
+// [70, 75, 80],
+// '[88, 82, 95],
 //     [60, 65, 70]
 // ];
 // console.log(marks[2])
@@ -289,7 +289,7 @@
 //     if(largestScore < num){
 //         secondHighest = largestScore
 //         largestScore = num
-        
+
 //     }else if (num > secondHighest && num!= largestScore){
 //         secondHighest = num 
 //     }
@@ -326,4 +326,101 @@
 // console.log(count)
 
 
+// const matrix = [
+//     [1, 2, 3],
+//     [4, 5, 6],
+//     [7, 8, 9]
+// ];
+// for (let i=0 ; i<matrix.length ; i++){
+//     for (let j=0; j<matrix[i].length ; j++){
+//         if (i==j){
+//             console.log(matrix[i][j])
+//         }
+//     }
+// }
+
+////////////////////////////////////////     16        ///////////////////////
+
+// const cart = [
+//     ["Laptop", 45000, 1],
+//     ["Mouse", 800, 2],
+//     ["Keyboard", 1500, 1],
+//     ["Headphones", 2500, 1]
+// ];
+
+// for (const [product, price, quantity] of cart) {
+//     let itemTotal = price * quantity;
+
+//     console.log(`Product: ${product}`);
+//     console.log(`Price: ${price}`);
+//     console.log(`Quantity: ${quantity}`);
+//     console.log(`Item Total: ${itemTotal}`);
+//     console.log("-------------------");
+// }
+
+
+
+// const cart = [
+//     ["Laptop", 45000, 1],
+//     ["Mouse", 800, 2],
+//     ["Keyboard", 1500, 1],
+//     ["Headphones", 2500, 1]
+// ];
+
+// for (let j = 0; j < cart.length; j++) {
+//     let product = cart[j][0];
+//     let price = cart[j][1];
+//     let quantity = cart[j][2];
+
+//     let itemTotal = price * quantity;
+//    console.log(`Product: ${product}`);
+//     console.log(`Price: ${price}`);
+//     console.log(`Quantity: ${quantity}`);
+//     console.log(`Item Total: ${itemTotal}`);
+//     console.log("-------------------");
+// }
+
+//////////////////////////////////////////
+
+// const cart = [
+//     ["Laptop", 45000, 1],
+//     ["Mouse", 800, 2],
+//     ["Keyboard", 1500, 1],
+//     ["Headphones", 2500, 1]
+// ];
+// let sum = 0 ;
+// for (let i=0 ; i<cart.length ; i++){
+//     let totalPriceOfEach = cart[i][2] * cart[i][1] ;
+//     sum += totalPriceOfEach
+
+// }
+// console.log(sum)
+
+//////////////////////////////////////      16            //////////////////////
+
+const attendance = [
+    ["Jenil", ["P", "P", "A", "P", "P"]],
+    ["Mahir", ["P", "A", "P", "P", "A"]],
+    ["Yashvi", ["P", "P", "P", "P", "P"]],
+    ["Arjun", ["A", "A", "P", "P", "A"]]
+];
+
+for (let i=0 ; i<attendance.length; i++){
+    let totalPresnt = 0 ;
+    let totalAbsent = 0 ;
+    console.log(attendance[i][0])  
+    for (let j=0 ; j<attendance[i][1].length ; j++){
+        // console.log(attendance[i][1])
+        if(attendance[i][1][j]==="P"){
+            totalPresnt++
+        }else if (attendance[i][1][j]){
+            totalAbsent++
+        }
+    }
+console.log(`Total Absent : ${totalAbsent}`)
+console.log(`Total Present : ${totalPresnt}`)
+
+
+
+}
 
