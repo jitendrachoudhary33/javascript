@@ -398,29 +398,142 @@
 
 //////////////////////////////////////      16            //////////////////////
 
-const attendance = [
-    ["Jenil", ["P", "P", "A", "P", "P"]],
-    ["Mahir", ["P", "A", "P", "P", "A"]],
-    ["Yashvi", ["P", "P", "P", "P", "P"]],
-    ["Arjun", ["A", "A", "P", "P", "A"]]
-];
+// const attendance = [
+//     ["Jenil", ["P", "P", "A", "P", "P"]],
+//     ["Mahir", ["P", "A", "P", "P", "A"]],
+//     ["Yashvi", ["P", "P", "P", "P", "P"]],
+//     ["Arjun", ["A", "A", "P", "P", "A"]]
+// ];
 
-for (let i=0 ; i<attendance.length; i++){
-    let totalPresnt = 0 ;
-    let totalAbsent = 0 ;
-    console.log(attendance[i][0])  
-    for (let j=0 ; j<attendance[i][1].length ; j++){
-        // console.log(attendance[i][1])
-        if(attendance[i][1][j]==="P"){
-            totalPresnt++
-        }else if (attendance[i][1][j]){
-            totalAbsent++
-        }
-    }
-console.log(`Total Absent : ${totalAbsent}`)
-console.log(`Total Present : ${totalPresnt}`)
+// for (let i=0 ; i<attendance.length; i++){
+//     let totalPresnt = 0 ;
+//     let totalAbsent = 0 ;
+//     console.log(attendance[i][0])  
+//     for (let j=0 ; j<attendance[i][1].length ; j++){
+//         // console.log(attendance[i][1])
+//         if(attendance[i][1][j]==="P"){
+//             totalPresnt++
+//         }else if (attendance[i][1][j]){
+//             totalAbsent++
+//         }
+//     }
+// console.log(`Total Absent : ${totalAbsent}`)
+// console.log(`Total Present : ${totalPresnt}`)
 
 
+// }
 
-}
+
+// //////////// /////////////   ///   17   //////////////////////////////////
+
+//  // Question = 1 
+
+
+// var matrix = [
+//     [10, 20, 30, 40],
+//     [50, 60, 70, 80],
+//     [90, 11, 22, 33]
+// ];
+// let bag = ""
+// for (let i=0 ; i<matrix[0].length ; i++){
+//         // console.log(matrix[0][i])
+//         bag += matrix[0][i] + " "
+        
+// }
+// console.log(bag)
+
+// // Question = 2 
+
+// var matrix = [
+//     [10, 20, 30],
+//     [40, 50, 60],
+//     [70, 80, 90],
+//     [11, 22, 33]
+// ];
+// let bag = ""
+// for ( let i=0 ; i<matrix.length ; i++){
+//     // console.log(matrix[i][1])
+//     bag += (matrix[i][1]) +" "
+// }
+// console.log(bag)
+
+// // Question = 3 
+
+// var matrix = [
+//     [10, 20, 30, 40],
+//     [50, 60, 70, 80],
+//     [90, 11, 22, 33],
+//     [44, 55, 66, 77]
+// ];
+// for (let i=0 ; i<matrix.length ; i++){
+//     for (let j=0 ; j<matrix.length; j++){
+//         if (i == j){
+//             console.log(matrix[i][j])
+//         }
+//     }
+// }
+
+// // Question = 4 
+
+// var matrix = [
+//     [10, 20, 30, 40],
+//     [50, 60, 70, 80],
+//     [90, 11, 22, 33],
+//     [44, 55, 66, 77]
+// ];
+// for (let i=matrix.length-1 ; i>=0 ; i--){
+//     for (let j=matrix.length ; j>=0; j--){
+//       if(i+j == matrix[0].length-1 ){
+//         console.log(matrix[i][j])
+//       }
+//     }
+// }
+
+// // Question = 5 
+
+// var matrix = [
+//     [10, 20, 30],
+//     [40, 50, 60],
+//     [70, 80, 90],
+//     [11, 22, 33]
+// ];
+// let bag = ""
+// for ( let i=0 ; i<matrix.length ; i++){
+//     // console.log(matrix[i][1])
+//     bag += (matrix[i][0]) +" "
+// }
+// console.log(bag)
+
+// // Question = 7 
+
+// var matrix = [
+//     [10, 20, 30],
+//     [40, 50, 60],
+//     [70, 80, 90]
+// ];
+// let n = matrix.length;
+// for (let j = 0; j < n; j++) {
+//     console.log(matrix[0][j]);
+// }
+// for (let i = 1; i < n; i++) {
+//     console.log(matrix[i][n - 1]);
+// }
+// for (let j = n - 2; j >= 0; j--) {
+//     console.log(matrix[n - 1][j]);
+// }
+// for (let i = n - 2; i > 0; i--) {
+//     console.log(matrix[i][0]);
+// }
+
+// // Question = 8 
+
+// var matrix = [
+//     [10, 20, 30],
+//     [40, 50, 60],
+//     [70, 80, 90]
+// ];
+// for (let i=matrix.length-1 ; i>=0 ; i--){
+//     for (let j=matrix.length[i]-1 ; j>=0 ; j--)
+//         console.log(matrix[i][j])
+// }
 
