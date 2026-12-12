@@ -1,0 +1,72 @@
+// // ///////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// var book = {
+//     title:"Harry Potter",
+//     auther:"Lord Voldemort",
+//     pages:795
+
+// }
+// console.log(book)
+
+// // ///////////////////  /////////////////////////////////////////
+
+// var student = {
+//     name:"jitesh"
+// }
+// var greet=()=>{
+//     console.log("Hello",student["name"])
+// }
+// greet()
+
+// // ////////////////////////////////////////////////////////////////
+
+// var  student = {name : "Rahul", age : 20, city : "Delhi"
+// }
+// console.log(student)                     
+
+// // ////////////////////////////////////////////////////////////////
+
+
+// var obj = new Object({
+//     name:"jitesh",
+//     age:"20"
+// })
+// console.log(obj)
+// console.log(obj["name"],obj["age"])
+// console.log(obj["name"],obj["age"])
+// obj.course="python"
+// obj["University or collage"]="SU"
+// console.log(obj)
+
+// ////////////////////////////////////////////////////////////////////
+
+var obj = {
+    name:"Aryan",
+    greet:function(){
+        console.log("Hello")
+    }
+}
+obj.greet()
+
+// ////////////////////////////////////////////////////////////////////
+
+var obj = {
+    name:"Aryan",
+    greet:function(){
+        console.log("Hello")
+    }
+}
+
+// ///////////////////////////////////////////////////////////////////////
+
+function Student(name,age,marks){
+    this.name = name;
+    this.age=age;
+    this.marks=marks
+}
+const student1 = new Student("Priya", 18, 90);
+console.log(student1)
+
+// /////////////////////////////////////////////////////////////////////////
+
+
