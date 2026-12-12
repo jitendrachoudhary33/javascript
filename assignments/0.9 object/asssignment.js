@@ -40,327 +40,455 @@
 
 // ////////////////////////////////////////////////////////////////////
 
-var obj = {
-    name:"Aryan",
-    greet:function(){
-        console.log("Hello")
+// var obj = {
+//     name:"Aryan",
+//     greet:function(){
+//         console.log("Hello")
+//     }
+// }
+// obj.greet()
+
+// // ////////////////////////////////////////////////////////////////////
+
+// var obj = {
+//     name:"Aryan",
+//     greet:function(){
+//         console.log("Hello")
+//     }
+// }
+
+// // ///////////////////////////////////////////////////////////////////////
+
+// function Student(name,age,marks){
+//     this.name = name;
+//     this.age=age;
+//     this.marks=marks
+// }
+// const student1 = new Student("Priya", 18, 90);
+// console.log(student1)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   SECTION = 6 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// var student = {
+//     name:"jitesh",
+//     age:19,
+// }
+// student.age=20
+// console.log(student)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// var student = {
+//     name:"jitesh",
+//     age:19,
+//     course:"CSE"
+// }
+// student.age=20
+// student["course"] = "Mechenical"
+// console.log(student)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// var student = {
+//     name:"jitesh",
+//     age:19
+// }
+// student.age="twenty"
+// console.log(student)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   SECTION = 7 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// var student = {
+//     name:"jitesh",
+//     age:19
+// }
+// delete student.age
+// console.log(student)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// var student = {
+//     name:"jitesh",
+//     age:19
+// }
+// delete student.course 
+// console.log(student)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var product = {
+    name:"Smart TV",
+    price:10223,
+    rating:9.0,
+    offer:"no offer now"
+}
+delete product.price;
+delete product.offer
+console.log(product)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var student = {
+    name:"jitesh",
+    age:19
+}
+delete student.age
+console.log(student["age"])
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   SECTION = 8 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var student = {
+    name:"jitesh",
+    marks:[60,80,90,100]
+}
+console.log(student.marks)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var workshop = {
+    name:"AWS",
+    adress:{
+        city:"Ahemdabad"
     }
 }
-obj.greet()
+console.log(workshop.adress)
 
-// ////////////////////////////////////////////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-var obj = {
-    name:"Aryan",
+var product = {
+    type:"color",
+    colors:["Red","Black","Green","Blue"],
+    address:{
+        city:"Gujrat"
+    }
+}
+console.log(product)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var student = {
+    name:"jitesh",
+    marks:[60,80,90,100],
     greet:function(){
-        console.log("Hello")
+        return `Hello ${this.name}`
+    }
+}
+console.log(student.greet())
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   SECTION = 9 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var study = {
+    name:"method",
+    greet:function(){
+        return "hii"
+    }
+}
+console.log(study.greet())
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var students = {
+    name:"jitesh",
+    getDetails:function(){
+        return this.name
+    }
+}
+console.log(students.getDetails())
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var student = {
+    name:"Aryan",
+    mark:40,
+    isPass:function(){
+        if (this.mark>=40){
+            return true
+        }else{return false}
+    }
+}
+console.log(student.isPass())
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var person = {
+    name:"Divyansh",
+    age:18,
+    isAdult : function(){
+        if(this.age>=18){return `${this.name} is Adult.`}
+        else{return `${this.name} is  below 18.`}
+    }
+}
+console.log(person.isAdult())
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   SECTION = 10 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var product = {
+    name:"Smart TV",
+    price:10223,
+    rating:9.0,
+    offer:"no offer now"
+}
+for(let key in product){
+    console.log(key)
+}
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var product = {
+    name:"Smart TV",
+    price:10223,
+    rating:9.0,
+    offer:"no offer now"
+}
+for(let i in product){
+    console.log(product[i])
+}
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var product = {
+    name:"Smart TV",
+    price:10223,
+    rating:9.0,
+    offer:"no offer now"
+}
+let t=0;
+for(let i in product){
+    t+=1
+}
+console.log(`Total properties are ${t}`)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var product = {
+    name:"Smart TV",
+    price:10223,
+    rating:9.0,
+    offer:"no offer now"
+}
+for(let i in product){
+    // console.log(typeof(product[i]))
+    if(typeof(product[i]) === "number"){
+        console.log(`${i}:${product[i]}`)
     }
 }
 
-// ///////////////////////////////////////////////////////////////////////
 
-function Student(name,age,marks){
-    this.name = name;
-    this.age=age;
-    this.marks=marks
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   SECTION = 11 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+var student = {
+    address : {
+        city:"Alwar",
+        pinCode:321605
+    }
 }
-const student1 = new Student("Priya", 18, 90);
-console.log(student1)
+ 
+console.log(student.address)
 
-// /////////////////////////////////////////////////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+var company = {
+    name: "Google",
+    industry: "Technology",
+    address: {
+        city: "California",
+        country: "USA",
+        pincode: 94043
+    },
+    employees: ["Aryan", "Rahul", "Jitesh", "Ananya"]
+};
 
+console.log(company);
 
-// /////////////////////////////////////////////////////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// /////////////////////////////////////////////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-// ////////// FUNCTION DECLERATION ///////////////////
+var company = {
+    name: "Google",
+    industry: "Technology",
+    address: {
+        city: "California",
+        country: "USA",
+        pincode: 94043
+    },
+    employees: ["Aryan", "Rahul", "Jitesh", "Ananya"]
+};
+for (let i in company.address){
+    console.log(`${i} : ${company.address[i]}`)
+}
 
-// function greet(){
-//     console.log("function decleration !")
-// }
-// greet()
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-// // ////////////////////// FUNCTION EXPRESSION  ///////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~   SECTION = 12 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-// var greet = function(){
-//     console.log("function expression !")
-// }
-// greet()
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-// // //////////////////// ARROW FUNCTION  /////////////////////////////////////
+var student = [
+    {name:"Aryan",EnrollmentNumber:113599},
+    {name:"Divyansh",EnrollmentNumber:114699},
+    {name:"Suman",EnrollmentNumber:133529},
+]
 
-// var greet = () => {
-//     console.log("arrow function !")
-// }
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-// greet()
+var student = [
+    {name:"Aryan",EnrollmentNumber:113599,mark:70},
+    {name:"Divyansh",EnrollmentNumber:114699,mark:90},
+    {name:"Suman",EnrollmentNumber:133529,mark:80},
+]
+for(let i of student){
+    console.log(i)
+}
 
-// // /////////////////////////////////////////////////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// var sayHi = (name) => {
-//     console.log("Hllo",name)
-// }
-// sayHi("jitesh")
 
-// var sayHi = name => {
-//     console.log("Hllo",name,"||","Arrow function with one parameter.")
-// }
-// sayHi("jitesh")
 
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var delta = () => {console.log("Arrow function without parameter.")}
-// delta()
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var add = (a,b) => {
-//     console.log("Multiple parameter with arrow function.")
-//     console.log(a+b)
-// }
-// add(2,4)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// // ///////////////////////////////////////////////////////////////////////////
 
-// var substraction = (a,b) => {return `${a-b},Arrow Function with Return`}
-// console.log(substraction(3,5))
 
-// // /////////////////////// IMPLICIT RETURN   /////////////////////////////////
 
-// var greet = () => "Good morning."
-// console.log(greet())
 
-// // ///////////////////////////////////////////////////////////////////////////
 
-// var sayHi = name => "Hi " + name
-// console.log(sayHi("Kartik"))
 
-// // ///////////////////////////////////////////////////////////////////////////
 
-// var handleAdd = (a,b) => a+b
-// console.log(handleAdd(24,3))
 
-// // //////////////////////////////////////////////////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// var findAvg = (a,b,c) => (a + b + c) / 3
-// console.log(findAvg(1,2,3))
 
-// // //////////////////////////////////////////////////////////////////////////
 
 
-// // /////////////////////// IMPLICIT RETURN   /////////////////////////////////
 
-// var greet = () => "Good morning."
-// console.log(greet())
 
-// // ///////////////////////////////////////////////////////////////////////////
-// const getStudent = () => ({
-//     name: "Rahul",
-//     age: 20
-// });
-// console.log(getStudent());
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var greet = (name="user") => "HELLO " + name
-// console.log(greet("JItesh"))
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var add = (a=0,b=0) => a+b
-// console.log(add(2,4))
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// // /////////////   Arrow Functions with Array Methods    ////////////////////
 
-// /////////////////////////////////////////////////////////////////////////////
 
-// // 1.forEach()
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// var arr = [1,2,3,4,5];
-// arr.forEach((num)=>{
-//     console.log(num)
-// })
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var nums = [1,2,3,4,5]
-// nums.forEach((num)=>{
-//     console.log(num**3)
-// })
 
-// // /////////////////////////////////////////////////////////////////////////
 
-// var arr = [1,2,3,4,5,6,7];
-// arr.forEach((ele,ind,arr)=>{
-//     console.log("the number"+(ind+1)+"is having a square root "+ele**1/2)
-// })
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// let price = [100 , 200,300,250];
-// price.forEach((e,i,p)=>{
-//     p[i]=e-e*0.1
-// })
-// console.log(price)
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// let colors = ["Red","Yellow","Green"];
-// colors.forEach(color=>console.log(color))
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var nums = [1,2,3,4,5]
-// var newNums = nums.forEach((num)=>{
-//     return (num**3)
-// })
-// console.log(newNums)
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var nums = [4,9,16,25];
-// var newNums = nums.map((element,index,nums)=>{
-//     return  Math.sqrt(element)  // element**(1/2) 
-// })
-// console.log(newNums)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// // //////////////////////////////////////////////////////////////////////////
 
-// var nums = [4,9,16,25];
-// var newNums = nums.map(element=>Math.sqrt(element) ) // element**(1/2) })
-// console.log(newNums)
 
-// // /////////////////////////////////////////////////////////////////////////
 
-// var nums = [4,9,16,25];
-// var newNums = nums.map((element)=>{
-//     if (element%2==1){
-//         return element
-//     }else{
-//         return "Even"
-//     }
-// } ) // element**(1/2) })
-// console.log(newNums)
 
 
 
-// // /////////////////////////////////////////////////////////////////////////
 
-// var students = ["Amit","Rahul","Naman","Daksh"];
-// var data = students.map(student => student.toUpperCase())
-// console.log(data)
 
-// // /////////////////////////////////////////////////////////////////////////
 
-// var cart = {
-//     products:[
-//         {name:"Redmi Note 7 pro",price:25000,rating:9.7},
-//         {name:"vivo t3 pro ",price:32000,rating:9.7},
-//         {name:"galaxy s25",price:75000,rating:9.7},
-//         {name:"iphone 17",price:135000 ,rating:9.7}
-//     ]
-// }
-// // cart["products"].forEach((ele)=>{
-// //     console.log("The product "+ele["name"] + "has price is " + ele["price"]+"RS")
-// // })
 
-// var productsName = cart.products.map(product=>product.name)
-// console.log(productsName)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// // /////////////////////////////////////////////////////////////////////////
 
-// ////////////////////////    ////////////////////////////////////////// 
-// /////                 FILTER                ////////
 
 
 
-// var nums = [4,9,16,25];
-// var newNums = nums.filter((element)=>{
-//     if (element%2==1){
-//         return element
-// }
-// } ) // element**(1/2) })
-// console.log(newNums)
 
-// //////////////////
-// ////////////////////////////////////////////////
 
-// var nums = [4,9,16,25];
 
-// // ///////////////////////////////////////////////////////////////////
 
-// var cart = {
-//     products:[
-//         {name:"Redmi Note 7 pro",price:25000,rating:9.7},
-//         {name:"vivo t3 pro ",price:32000,rating:9.7},
-//         {name:"galaxy s25",price:75000,rating:9.7},
-//         {name:"iphone 17",price:135000 ,rating:9.7}
-//     ]
-// }
-// var output = cart.products.filter(product=>product.price>=30000)
-// console.log(output)
 
-// //////////////////////////////////////////////////////////////////
 
-// let prompt = require("prompt-sync")();
-// let inp = prompt("Enter numbers : ");
-// let arr = inp.split(" ").map(Number)
-// console.log(arr)
 
-// ///////////////////////////////////////////////////////////////////
-// ////    REDUCE()    ///////////////
 
-// var arr = [1,3,5];
-// let sum = arr.reduce((acc,curr)=>{
-//     return acc+curr;
-// },0)
-// console.log(sum)
 
-// ////////////////////////////////////////////////////////////////////
 
-// let marks = [77,66,99,88];
-// let maxMarks = marks.reduce((a,c)=>{
-//     return c>a ? c : a ;
-// },marks[0])
-// console.log(maxMarks)
 
-// ///////////////////////////////////////////////////////////////////
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-// var cart = {
-//     products : [
-//         {name : "Samsung TV",price:25000,rating:4.4},
-//         {name : "REDMI SmartPhone",price:15000,rating:4.9},
-//         {name : "LG fridge",price:45000,rating:4.2}
-//     ]
-// }
-// let name = cart.products.reduce((a,c)=>{
-//     a.push(c.name)
-//     return a
-// },[])
-// console.log(name)
 
-// //////////////////////////////////////////////////////////////////
 
-// let studentName = "dfgrnbidntrbin";
-// let studentNameArr = studentName.split("");
-// let st = studentNameArr.reduce((a,c)=>{
-//     if (a[c]==undefined){
-//         a[c]=1
-//     }else{
-//         a[c]++
-//     }
-//     return a
-// },{})
 
-// console.log(st)
 
-// ///////////////////////////////////////////////////////////////////
+
+
+
+
+
+
+
+
+
+
+
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+
+
+
+
+
+
+
+
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+
+
 
 
 

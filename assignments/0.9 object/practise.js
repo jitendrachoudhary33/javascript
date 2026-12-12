@@ -102,31 +102,64 @@
 
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
-var students = [
-    {name : "rahul",marks:80},
-    {name : "rohit",marks:98},
-    {name : "rounak",marks:95},
-    {name : "raj",marks:105}
-]
-let maximumMarks = -Infinity
-let name = ""
-for (let i of students){
-    if (maximumMarks<i.marks){
-        maximumMarks=i.marks
-        name=i.name
-    }
-}
-console.log(`Highest marks of the student name ${name} and marks is ${maximumMarks}. `)
+// var students = [
+//     {name : "rahul",marks:80},
+//     {name : "rohit",marks:98},
+//     {name : "rounak",marks:95},
+//     {name : "raj",marks:105}
+// ]
+// let maximumMarks = -Infinity
+// let name = ""
+// for (let i of students){
+//     if (maximumMarks<i.marks){
+//         maximumMarks=i.marks
+//         name=i.name
+//     }
+// }
+// console.log(`Highest marks of the student name ${name} and marks is ${maximumMarks}. `)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+// var students = {
+//     name:"jitesh",
+//     age:20,
+//     course:"python"
+// }
+// console.log(Object.keys(students))
+// console.log(Object.values(students))
+// console.log(Object.entries(students))
+// console.log("age" in students)
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+// var student = {
+//     name:"jitesh",
+//     age:20,
+//     marks:[85, 92, 88],
+//     getAverage : function (){
+//         let total = 0
+//         for (const i of student.marks){
+//             console.log(i)
+//             total+=i 
+//         }
+//         return total/this.marks.length;
+
+//     }
+// }
+
+// console.log(student.getAverage())
+
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
+
+// var student = {name:"rohan"}
+// delete student.name
+// console.log(student)
 
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 
 
-
+   
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
 // ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
-// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~````
-
