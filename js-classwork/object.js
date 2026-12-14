@@ -204,6 +204,69 @@
 
 // ///////////////////////////////////////////////////////////////////////////////////////////
 
+// var students = [
+//     {name:"jitesh",marks:90},
+//     {name:"kabir",marks:80},
+//     {name:"Ananya",marks:70}
+// ]
+// let filteredStudents = [];
+// for (let i=0 ; i<students.length ; i++){
+//     if (students[i].marks>=85){
+//         filteredStudents.push(students[i])
+//     }
+// }
+// console.log(filteredStudents)
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+// var students = [
+//     {name:"jitesh",marks:90},
+//     {name:"kabir",marks:80},
+//     {name:"Ananya",marks:70}
+// ]
+
+// let shorterdarrey1 =  students.sort(function(a,b){
+//     return a.name>b.name ? 1:-1;
+
+// })
+// console.log(shorterdarrey1)
+
+// let shorterdarrey1 =  students.sort(function(a,b){
+//     return a.name - b.name
+
+// })
+// console.log(shorterdarrey1)
+
+// let shorterdarrey1 =  students.sort(function(a,b){
+//     return a.marks - b.marks
+// })
+// console.log(shorterdarrey1)
+
+// let shorterdarrey2 =  students.sort(function(a,b){
+//     return b.marks - a.marks
+// })
+// console.log(shorterdarrey2)
+
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+let obj1 = {
+    apple:"a",
+    banana:"b",
+    cerry:"c"
+}
+let obj2={}
+for (const key in obj1){
+    console.log(key)
+    obj2[obj1[key]]=key
+}
+console.log(obj2)
+
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 
 
 
