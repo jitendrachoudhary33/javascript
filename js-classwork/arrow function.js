@@ -288,6 +288,40 @@
 
 // ///////////////////////////////////////////////////////////////////
 
+// var arry = [12,43,54,67,76];
+// arry.forEach((ele,ind) => {
+//     if (ele==67){
+//         console.log(ind)
+//     }
+// })
 
 
+
+
+// const fruits = ["Apple", "Mango","papaya", "Orange"];
+// const result = fruits.map((fruit, index, arr) => {
+//     return fruit + " - " + index;
+// });
+// console.log(result);
+
+
+
+
+//  filter()   
+
+
+
+
+
+
+
+
+
+
+const numbers = [10, 20, 30, 40];
+const total = numbers.reduce((sum, num) => {
+    return sum + num;
+}, 0);
+
+console.log(total);
 
